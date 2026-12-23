@@ -118,7 +118,7 @@ class MainActivity : AppCompatActivity() {
         }
         urlInput = EditText(this).apply {
             hint = "অধ্যায়ের ওয়েব ঠিকানা"
-            singleLine = true
+            setSingleLine(true)
             textSize = 14f
             setPadding(dp(12), 0, dp(12), 0)
         }
@@ -203,7 +203,7 @@ class MainActivity : AppCompatActivity() {
 
         searchInput = EditText(this).apply {
             hint = "সংরক্ষিত অধ্যায় খুঁজুন"
-            singleLine = true
+            setSingleLine(true)
             textSize = 13f
             setPadding(dp(10), 0, dp(10), 0)
             addTextChangedListener(SimpleTextWatcher { renderLibrary() })
